@@ -12957,13 +12957,6 @@ tbody.custom-tbody > tr > td {
     z-index: 1049 !important;
 } */
 
-button#emailVerificationControl_but_send_code.sendCode {
-    color: var(--color-link-primary) !important;
-    background: transparent;
-    box-shadow: none !important;
-    outline: none !important;
-}
-
 button#emailVerificationControl_but_send_new_code.sendNewCode {
     position: relative;
     color: var(--color-link-primary);
