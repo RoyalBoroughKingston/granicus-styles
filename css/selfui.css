@@ -3,6 +3,7 @@
     /* Primary brand colours */
     --color-rbk-blue: #162655;
     --color-blue: #0060AC;
+    --color-blue-pale: var(--color-blue-pale);
 
     /* Secondary and utility colours */
     --color-text-primary: #0B0C0C;
@@ -383,7 +384,7 @@ p.lead {
     padding: 1.6rem 2.4rem 1.6rem 3.2rem !important;
     clear: both;
     border-left: 10px solid var(--color-blue);
-    background: #E8F1F8;
+    background: var(--color-blue-pale);
 }
 
 .inset-text h3 {
@@ -1856,4 +1857,9 @@ table#MyRequestTable+.table_actions>.table_buttons {
 
 .ui-pnotify.ui-pnotify-with-icon .ui-pnotify-text {
     margin-left: 0;
+}
+
+div.error.pageLevel, div.verificationInfoText, div.verificationSuccessText, div.verificationErrorText {
+    border-left: 10px solid var(--color-blue);
+    background: var(--color-blue-pale);
 }
