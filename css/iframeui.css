@@ -2574,7 +2574,7 @@ textarea.input-lg, select[multiple].input-lg {
     white-space: normal;
     padding: 1.2rem 2.4rem;
     font-size: 1.8rem;
-    line-height: 1.42857143;
+    line-height: 28px;
     border-radius: 4px;
     -webkit-user-select: none;
     -moz-user-select: none;
@@ -2582,6 +2582,14 @@ textarea.input-lg, select[multiple].input-lg {
     user-select: none;
     padding: 1.2rem 2.4rem;
     border-radius: 0.8rem;
+}
+
+@media (min-width: 768px) {
+    ._AF .btn, .achieveforms-container .btn, .btn, .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
+        font-size: 2rem;
+        line-height: 26px;
+
+    }
 }
 
 .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
@@ -10442,7 +10450,7 @@ input[type='text'] {
 .btn-default, .btn.btn-default,
 .btn-af, .btn.btn-af {
     border-radius: 8px;
-    padding: 10px 25px;
+    padding: 1.2rem 2.4rem;
     color: var(--color-white);
     border: 0;
     outline: none;
@@ -11899,7 +11907,7 @@ span.form-link-color {
     font-size: 16px !important;
     border-radius: 0 !important;
     box-shadow: none !important;
-    padding: 10px 25px !important;
+    padding: 1.2rem 2.4rem !important;
 }
 
 .link-search-button:hover {
@@ -12948,3 +12956,32 @@ tbody.custom-tbody > tr > td {
     transform: scale(3);
     z-index: 1049 !important;
 } */
+
+button#emailVerificationControl_but_send_code.sendCode {
+    color: var(--color-link-primary) !important;
+    background: transparent;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode {
+    position: relative;
+    color: var(--color-link-primary);
+    background: transparent;
+    box-shadow: none;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:hover {
+    color: var(--color-link-hover);
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:active {
+    color: var(--color-link-hover);
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:focus:not(:active):not(:hover) {
+    background: var(--color-focus);
+    color: var(--color-link-hover) !important;
+}
